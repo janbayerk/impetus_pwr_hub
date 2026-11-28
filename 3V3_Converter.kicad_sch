@@ -2435,7 +2435,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 155.702 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -2839,7 +2839,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VAL0015A-MFG"
+		(property "Footprint" "impetus-footprints:CONV_TPS552852VALR"
 			(at 116.332 74.168 0)
 			(hide yes)
 			(show_name no)
@@ -3037,7 +3037,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 155.702 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -4231,7 +4231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 38.1 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4310,7 +4310,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 95.758 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -4390,7 +4390,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 142.24 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4472,7 +4472,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_SMD:L_Sumida_CDMC6D28_7.25x6.5mm"
 			(at 148.59 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -4551,7 +4551,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 88.9 100.838 90)
 			(hide yes)
 			(show_name no)
@@ -4792,7 +4792,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 36.322 113.03 90)
 			(hide yes)
 			(show_name no)

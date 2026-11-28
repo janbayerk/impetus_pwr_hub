@@ -1913,7 +1913,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RGV16_2P16X2P16"
+		(property "Footprint" "impetus-footprints:INA3221VQFN16"
 			(at 136.652 74.422 0)
 			(hide yes)
 			(show_name no)
@@ -2121,7 +2121,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 198.882 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -2282,7 +2282,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 177.292 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -2761,7 +2761,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 187.452 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -2843,7 +2843,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 167.132 83.82 90)
 			(hide yes)
 			(show_name no)

@@ -3359,7 +3359,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_SMD:D_PowerDI-123"
 			(at 113.03 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3758,7 +3758,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical_SMD"
 			(at 96.52 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -3952,7 +3952,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical_SMD"
 			(at 179.07 76.2 0)
 			(hide yes)
 			(show_name no)

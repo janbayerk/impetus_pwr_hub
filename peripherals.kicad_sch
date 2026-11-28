@@ -1409,7 +1409,7 @@
 	)
 	(rectangle
 		(start 20.32 36.83)
-		(end 113.03 87.63)
+		(end 88.9 87.63)
 		(stroke
 			(width 0)
 			(type solid)
@@ -1857,16 +1857,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 69.85) (xy 101.6 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "80779dbe-8e14-4a36-b866-ab1186e109a6")
-	)
-	(wire
-		(pts
 			(xy 135.89 137.16) (xy 135.89 160.02)
 		)
 		(stroke
@@ -1884,16 +1874,6 @@
 			(type default)
 		)
 		(uuid "8f78ea20-2acc-4447-a6d8-4b83bd9e4786")
-	)
-	(wire
-		(pts
-			(xy 101.6 58.42) (xy 101.6 62.23)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9290d4af-5e2d-43b6-bd7b-3dc5185e9ccd")
 	)
 	(wire
 		(pts
@@ -2115,16 +2095,6 @@
 		)
 		(uuid "f81de9ba-d357-4cc6-a98b-9cab8934b4e6")
 	)
-	(wire
-		(pts
-			(xy 101.6 45.72) (xy 101.6 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fcefe392-683e-45d6-83a2-b65aa305fc2f")
-	)
 	(global_label "SDA"
 		(shape input)
 		(at 127 154.94 0)
@@ -2194,30 +2164,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "blink_red"
-		(shape input)
-		(at 101.6 76.2 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9b8da59c-67f2-4fcb-9534-1cb66a8c0b6c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 90.0273 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -2438,7 +2384,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 50.8 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -2690,7 +2636,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 42.926 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -2757,99 +2703,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 101.6 66.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "362a7054-374d-4901-9d53-aaecc6dcd8e0")
-		(property "Reference" "D11"
-			(at 105.41 66.3574 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "red"
-			(at 105.41 68.8974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 101.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1eda59c3-670e-45c3-a828-5d7a67dadc3a")
-		)
-		(pin "1"
-			(uuid "a51159cd-ec36-4450-8600-e9f1d1674c5a")
-		)
-		(instances
-			(project "IMPETUS_Board"
-				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/154a15f8-d8d5-45e6-ae95-a155486665e6"
-					(reference "D11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 120.65 137.16 90)
 		(unit 1)
@@ -2881,7 +2734,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 120.65 138.938 90)
 			(hide yes)
 			(show_name no)
@@ -2963,7 +2816,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 76.2 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -3056,7 +2909,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 23.622 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -3105,84 +2958,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 101.6 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6e6cdee4-0881-47d4-bc91-e61a245e62b0")
-		(property "Reference" "#PWR075"
-			(at 101.6 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 101.6 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 101.6 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "91d0872a-edff-4078-888e-e2714ac817cd")
-		)
-		(instances
-			(project "IMPETUS_Board"
-				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/154a15f8-d8d5-45e6-ae95-a155486665e6"
-					(reference "#PWR075")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 57.15 137.16 90)
 		(unit 1)
@@ -3214,7 +2989,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 57.15 138.938 90)
 			(hide yes)
 			(show_name no)
@@ -3374,7 +3149,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 98.552 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -3456,7 +3231,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 49.022 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -3616,7 +3391,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 74.422 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -3659,88 +3434,6 @@
 			(project "IMPETUS_Board"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/154a15f8-d8d5-45e6-ae95-a155486665e6"
 					(reference "R56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 101.6 54.61 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b562de97-59fb-42c7-b3a8-125ffe8be8a5")
-		(property "Reference" "R57"
-			(at 104.14 53.3399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.5k"
-			(at 104.14 55.8799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.822 54.61 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 101.6 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 101.6 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d1ebfb9d-93ec-44dc-8ec6-1dbbde119a2a")
-		)
-		(pin "2"
-			(uuid "7085a4ff-ba07-455b-8027-10ca8619cb41")
-		)
-		(instances
-			(project "IMPETUS_Board"
-				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/154a15f8-d8d5-45e6-ae95-a155486665e6"
-					(reference "R57")
 					(unit 1)
 				)
 			)
@@ -4092,7 +3785,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0603_1608Metric"
 			(at 25.4 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4185,7 +3878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 106.426 157.48 0)
 			(hide yes)
 			(show_name no)
