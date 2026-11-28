@@ -1902,9 +1902,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "10kohm -> const. 20deg reading\n"
+	(text "10kohm -> const. 20deg reading\nbasicly tricks the converter, but battery \nthermal measurement might be tricky"
 		(exclude_from_sim no)
-		(at 137.414 131.572 0)
+		(at 129.794 132.334 0)
 		(effects
 			(font
 				(size 0.762 0.762)

@@ -3814,7 +3814,7 @@
 		)
 		(uuid "94d893e1-bfcb-49e0-adba-95c77add5abc")
 		(property "Sheetname" "BAT_CHARGER"
-			(at 82.55 75.4884 0)
+			(at 82.55 75.4376 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3825,7 +3825,7 @@
 			)
 		)
 		(property "Sheetfile" "untitled.kicad_sch"
-			(at 82.55 102.1846 0)
+			(at 82.55 102.2354 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

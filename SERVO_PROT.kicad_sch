@@ -2241,7 +2241,7 @@
 		)
 		(uuid "b09eaff5-6aa7-4c25-a66e-50e5b65d237e")
 	)
-	(text "C40 should be rated for Vin + 10V\nTI's spice model has this weird function for high voltages at \npin 7\n"
+	(text "C42 should be rated for Vin + 10V\nTI's spice model has this weird function for high voltages at \npin 7\n"
 		(exclude_from_sim no)
 		(at 149.606 65.786 0)
 		(effects

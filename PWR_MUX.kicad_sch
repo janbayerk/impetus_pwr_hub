@@ -1322,16 +1322,6 @@
 		)
 		(uuid "3d179ba3-94bf-4b81-8853-5bfe75686d23")
 	)
-	(text "esd protection diodes for clamping\nvoltage spikes during hot plugging\n"
-		(exclude_from_sim no)
-		(at 85.344 61.468 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "60ec1eab-8c6b-4164-a068-a9906937b892")
-	)
 	(text "see datasheet table 9-3"
 		(exclude_from_sim no)
 		(at 32.004 114.3 0)
