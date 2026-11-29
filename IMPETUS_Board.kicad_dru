@@ -1,0 +1,4 @@
+(version 1)
+(rule "QFN_U1"
+  (condition "A.Parent == 'U1' || B.Parent == 'U1'")
+  (constraint clearance (min 0.1mm)))

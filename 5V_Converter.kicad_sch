@@ -1660,13 +1660,19 @@
 		(uuid "1fa740c1-8086-4e44-a9c9-f7172fac74fb")
 	)
 	(junction
+		(at 73.66 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3739adcc-f865-4308-8f6c-ee6b81938b86")
+	)
+	(junction
 		(at 186.69 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "4e074078-7cf4-49be-ac6e-378687623c16")
 	)
 	(junction
-		(at 67.31 133.35)
+		(at 58.42 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55cdc745-de3c-4ec9-8861-3d2e60e717cd")
@@ -1690,7 +1696,7 @@
 		(uuid "6b39cd93-2092-4327-8b1c-0f41d671cc3c")
 	)
 	(junction
-		(at 67.31 116.84)
+		(at 58.42 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "753a17df-c823-41c2-b348-7f8784ec6ff8")
@@ -1708,7 +1714,7 @@
 		(uuid "80e0a424-bddd-41be-a0cb-a9d5ecb9be51")
 	)
 	(junction
-		(at 72.39 78.74)
+		(at 63.5 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8750b6ff-c888-44f5-9702-04d206a97d93")
@@ -1720,7 +1726,7 @@
 		(uuid "9326729e-24cc-4b40-9a9c-0691f5952814")
 	)
 	(junction
-		(at 67.31 78.74)
+		(at 58.42 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "96b0edcc-b635-47d1-a311-7f5f1000072f")
@@ -1843,6 +1849,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 78.74) (xy 82.55 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0d257b5c-928a-47c9-9b4e-3146f667f38e")
+	)
+	(wire
+		(pts
 			(xy 102.87 81.28) (xy 102.87 82.55)
 		)
 		(stroke
@@ -1883,7 +1899,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 133.35) (xy 67.31 133.35)
+			(xy 49.53 133.35) (xy 58.42 133.35)
 		)
 		(stroke
 			(width 0)
@@ -1913,7 +1929,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 116.84) (xy 92.71 116.84)
+			(xy 58.42 116.84) (xy 92.71 116.84)
 		)
 		(stroke
 			(width 0)
@@ -1923,7 +1939,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 78.74) (xy 82.55 78.74)
+			(xy 63.5 78.74) (xy 73.66 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1963,7 +1979,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 114.3) (xy 67.31 116.84)
+			(xy 58.42 114.3) (xy 58.42 116.84)
 		)
 		(stroke
 			(width 0)
@@ -2023,7 +2039,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 78.74) (xy 72.39 78.74)
+			(xy 58.42 78.74) (xy 63.5 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2153,7 +2169,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 133.35) (xy 67.31 133.35)
+			(xy 92.71 133.35) (xy 58.42 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2163,7 +2179,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 78.74) (xy 72.39 81.28)
+			(xy 63.5 78.74) (xy 63.5 81.28)
 		)
 		(stroke
 			(width 0)
@@ -2203,7 +2219,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 116.84) (xy 67.31 121.92)
+			(xy 58.42 116.84) (xy 58.42 121.92)
 		)
 		(stroke
 			(width 0)
@@ -2250,6 +2266,16 @@
 			(type default)
 		)
 		(uuid "8430301f-1e1b-4f5c-9594-fe78e113786f")
+	)
+	(wire
+		(pts
+			(xy 73.66 88.9) (xy 73.66 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b0431ba-2f5e-4443-841c-9538d490cb81")
 	)
 	(wire
 		(pts
@@ -2313,7 +2339,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 78.74) (xy 67.31 78.74)
+			(xy 49.53 78.74) (xy 58.42 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2373,7 +2399,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 88.9) (xy 72.39 91.44)
+			(xy 63.5 88.9) (xy 63.5 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2613,7 +2639,17 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 106.68) (xy 67.31 78.74)
+			(xy 73.66 78.74) (xy 73.66 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4e81368-388b-4c21-bbb2-cfb34fea45a9")
+	)
+	(wire
+		(pts
+			(xy 58.42 106.68) (xy 58.42 78.74)
 		)
 		(stroke
 			(width 0)
@@ -2653,7 +2689,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 129.54) (xy 67.31 133.35)
+			(xy 58.42 129.54) (xy 58.42 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2772,7 +2808,7 @@
 		(uuid "372908de-a17d-4425-952c-6358b1bb4705")
 	)
 	(label "AGND"
-		(at 58.42 133.35 0)
+		(at 49.53 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2828,7 +2864,7 @@
 	)
 	(hierarchical_label "VBUS"
 		(shape input)
-		(at 58.42 78.74 180)
+		(at 49.53 78.74 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2839,7 +2875,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 72.39 91.44 0)
+		(at 63.5 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2850,7 +2886,7 @@
 		(fields_autoplaced yes)
 		(uuid "0715fe2e-99be-4230-8e98-7dbb7b570f80")
 		(property "Reference" "#PWR025"
-			(at 72.39 97.79 0)
+			(at 63.5 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2861,7 +2897,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 72.39 96.52 0)
+			(at 63.5 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2871,7 +2907,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 91.44 0)
+			(at 63.5 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2882,7 +2918,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 91.44 0)
+			(at 63.5 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2893,7 +2929,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 72.39 91.44 0)
+			(at 63.5 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3017,7 +3053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 90.932 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3028,7 +3064,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.1352 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -3110,7 +3146,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 103.8352 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3475,7 +3511,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 67.31 110.49 0)
+		(at 58.42 110.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3486,7 +3522,7 @@
 		(fields_autoplaced yes)
 		(uuid "4513da6d-10ff-4603-aac3-4526df48a383")
 		(property "Reference" "R24"
-			(at 69.85 109.2199 0)
+			(at 60.96 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3497,7 +3533,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 69.85 111.7599 0)
+			(at 60.96 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3508,7 +3544,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 65.532 110.49 90)
+			(at 56.642 110.49 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3519,7 +3555,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 110.49 0)
+			(at 58.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3530,7 +3566,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 67.31 110.49 0)
+			(at 58.42 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3586,7 +3622,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 142.24 123.4948 0)
 			(hide yes)
 			(show_name no)
@@ -3738,7 +3774,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 173.99 96.012 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3749,7 +3785,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 182.5752 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3820,7 +3856,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 181.61 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3831,7 +3867,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 178.7652 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3995,6 +4031,84 @@
 			(project "IMPETUS_Board"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/2230c0e2-09b4-4fba-b791-03788abdf687"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 73.66 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67e0d3c0-0540-4b7b-be7b-4781c4cc4713")
+		(property "Reference" "#PWR075"
+			(at 73.66 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 96.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81928eaf-0413-4151-9886-7dcc02c08970")
+		)
+		(instances
+			(project "IMPETUS_Board"
+				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/2230c0e2-09b4-4fba-b791-03788abdf687"
+					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -4328,7 +4442,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_Zener")
-		(at 67.31 125.73 270)
+		(at 58.42 125.73 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4339,7 +4453,7 @@
 		(fields_autoplaced yes)
 		(uuid "9b7a063a-c6dd-468a-a40b-c867a31831e9")
 		(property "Reference" "D2"
-			(at 69.85 124.4599 90)
+			(at 60.96 124.4599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4350,7 +4464,7 @@
 			)
 		)
 		(property "Value" "3V3 Zener"
-			(at 69.85 126.9999 90)
+			(at 60.96 126.9999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4361,7 +4475,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 67.31 125.73 0)
+			(at 58.42 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4372,7 +4486,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 125.73 0)
+			(at 58.42 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4383,7 +4497,7 @@
 			)
 		)
 		(property "Description" "Zener diode"
-			(at 67.31 125.73 0)
+			(at 58.42 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4519,7 +4633,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 210.5152 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4562,6 +4676,87 @@
 			(project "IMPETUS_Board"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/2230c0e2-09b4-4fba-b791-03788abdf687"
 					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 73.66 85.09 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b376b4f6-496b-435a-aed5-c2c40ac01f90")
+		(property "Reference" "C56"
+			(at 74.93 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 75.184 87.122 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 74.6252 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 73.66 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e8d9c096-7d83-46bf-89cf-a3a0e9eb854d")
+		)
+		(pin "1"
+			(uuid "cd5880df-8bb7-43b9-adb0-9f1116d6e301")
+		)
+		(instances
+			(project "IMPETUS_Board"
+				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/2230c0e2-09b4-4fba-b791-03788abdf687"
+					(reference "C56")
 					(unit 1)
 				)
 			)
@@ -4678,7 +4873,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 232.1052 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4749,7 +4944,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 181.61 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4760,7 +4955,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 178.7652 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4841,7 +5036,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 200.3552 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4923,7 +5118,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 149.5552 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5082,7 +5277,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 220.6752 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -5290,7 +5485,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 72.39 85.09 0)
+		(at 63.5 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5300,7 +5495,7 @@
 		(dnp no)
 		(uuid "f32cb807-d61d-4585-9e28-a6ac6eda4e2a")
 		(property "Reference" "C26"
-			(at 73.66 82.55 0)
+			(at 64.77 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5310,8 +5505,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11uF"
-			(at 73.914 87.122 0)
+		(property "Value" "10uF"
+			(at 65.024 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5321,8 +5516,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 73.3552 88.9 0)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 64.4652 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5333,7 +5528,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 85.09 0)
+			(at 63.5 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5344,7 +5539,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 72.39 85.09 0)
+			(at 63.5 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5469,7 +5664,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "11uF"
+		(property "Value" "10uF"
 			(at 84.074 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5480,7 +5675,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
 			(at 83.5152 88.9 0)
 			(hide yes)
 			(show_name no)

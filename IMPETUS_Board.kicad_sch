@@ -2485,7 +2485,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm"
 			(at 52.3748 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3128,7 +3128,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_JST:JST_EH_B2B-EH-A_1x02_P2.50mm_Vertical"
 			(at 114.3 93.726 90)
 			(hide yes)
 			(show_name no)

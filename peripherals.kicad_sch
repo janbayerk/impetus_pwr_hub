@@ -2213,8 +2213,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 88.646 146.05 0)
+		(property "Value" "100nF"
+			(at 87.884 145.796 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2224,7 +2224,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 94.9452 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -2554,7 +2554,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 31.4452 147.32 0)
 			(hide yes)
 			(show_name no)
