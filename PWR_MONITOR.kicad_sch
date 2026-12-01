@@ -1386,18 +1386,6 @@
 		(uuid "168548a1-a4d6-4732-a081-ddd723b4fc73")
 	)
 	(junction
-		(at 189.23 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "538b2467-a21d-4c82-b83d-2ee0577c7681")
-	)
-	(junction
-		(at 179.07 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "85210af0-8f57-4cac-8f67-c15885c0e63d")
-	)
-	(junction
 		(at 106.68 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1409,25 +1397,13 @@
 		(color 0 0 0 0)
 		(uuid "f66d4228-c192-4e37-b82f-bf8f6d6bf217")
 	)
-	(wire
-		(pts
-			(xy 179.07 91.44) (xy 179.07 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04b1693f-a291-47b4-8379-3292d0c64e4e")
+	(no_connect
+		(at 163.83 91.44)
+		(uuid "4b3c8905-bece-4e36-85d8-fe69f6792aad")
 	)
-	(wire
-		(pts
-			(xy 189.23 93.98) (xy 189.23 87.63)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0bee1010-0fd5-4958-afb7-f121b73024c0")
+	(no_connect
+		(at 163.83 93.98)
+		(uuid "ae6de7f4-9663-4e99-af3f-c739b5462947")
 	)
 	(wire
 		(pts
@@ -1511,16 +1487,6 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 76.2) (xy 189.23 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "56f6a55b-2aea-4ae0-bb98-8ac2b41f6081")
-	)
-	(wire
-		(pts
 			(xy 99.06 119.38) (xy 113.03 119.38)
 		)
 		(stroke
@@ -1571,16 +1537,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 76.2) (xy 189.23 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "948e6c0d-b194-4bd4-b00b-265620c21fd4")
-	)
-	(wire
-		(pts
 			(xy 106.68 133.35) (xy 106.68 134.62)
 		)
 		(stroke
@@ -1598,16 +1554,6 @@
 			(type default)
 		)
 		(uuid "ae163ac9-aa52-4c3d-897b-4b26be2b20a3")
-	)
-	(wire
-		(pts
-			(xy 163.83 93.98) (xy 189.23 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4e6829a-d7ea-497c-980f-629eeae14a3c")
 	)
 	(wire
 		(pts
@@ -1631,7 +1577,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 76.2) (xy 200.66 76.2)
+			(xy 168.91 76.2) (xy 200.66 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1648,16 +1594,6 @@
 			(type default)
 		)
 		(uuid "c38ede28-f3b7-46dc-9ca3-e5dd6d268711")
-	)
-	(wire
-		(pts
-			(xy 179.07 76.2) (xy 179.07 80.01)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8474589-7aaf-4da7-9336-071a906043da")
 	)
 	(wire
 		(pts
@@ -1708,16 +1644,6 @@
 			(type default)
 		)
 		(uuid "f8f7e5b0-3910-4656-befc-c65175820e68")
-	)
-	(wire
-		(pts
-			(xy 163.83 91.44) (xy 179.07 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc88518b-7ce5-4253-a458-25b0b436f69c")
 	)
 	(global_label "Warning"
 		(shape input)
@@ -2249,88 +2175,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 179.07 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86819dc4-768c-4d1d-aecf-c453754ea59c")
-		(property "Reference" "R16"
-			(at 181.61 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 181.61 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 177.292 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 179.07 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "d543030a-d7cc-4cf2-b08c-4f3e8bdbe96b")
-		)
-		(pin "1"
-			(uuid "dd973560-720e-4d02-ae82-3af5149d9dfa")
-		)
-		(instances
-			(project "IMPETUS_Board"
-				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/7db6fd57-2c80-4ce6-b2c3-e80fe392fcdc"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 99.06 114.3 90)
 		(unit 1)
@@ -2722,88 +2566,6 @@
 			(project "IMPETUS_Board"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/7db6fd57-2c80-4ce6-b2c3-e80fe392fcdc"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 189.23 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dfb44551-f96e-4fdd-bd2d-77d41375de8f")
-		(property "Reference" "R17"
-			(at 191.77 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 191.77 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 187.452 83.82 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 189.23 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 189.23 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5e4a76cd-fd52-4df5-8097-fd0e8a5e9761")
-		)
-		(pin "1"
-			(uuid "85a0d700-baa0-4709-8d15-db1692f6da33")
-		)
-		(instances
-			(project "IMPETUS_Board"
-				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/7db6fd57-2c80-4ce6-b2c3-e80fe392fcdc"
-					(reference "R17")
 					(unit 1)
 				)
 			)
