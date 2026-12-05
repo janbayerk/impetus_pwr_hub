@@ -569,7 +569,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../Downloads/impetus-pwr-hub-v2.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
