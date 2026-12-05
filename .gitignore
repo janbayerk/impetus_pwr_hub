@@ -11,3 +11,4 @@ _autosave-*
 .history/
 _restore_backup_*/
 *.lck
+*.bkp
