@@ -2443,7 +2443,7 @@
 			(uuid "71cf87f9-7ed4-4267-b6cd-f9aed405210f")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "#PWR011")
 					(unit 1)
@@ -2525,7 +2525,7 @@
 			(uuid "0e3ec21d-ef2c-436f-bc1c-29623fcbc8f0")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "C53")
 					(unit 1)
@@ -2607,7 +2607,7 @@
 			(uuid "618cc61e-d3c8-461f-92e8-2d24b31888a8")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "R13")
 					(unit 1)
@@ -2685,7 +2685,7 @@
 			(uuid "57a49018-286a-46e6-9e98-084163df55e9")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "#PWR010")
 					(unit 1)
@@ -2764,7 +2764,7 @@
 			(uuid "03daed00-ebb4-4636-8181-4c5da2072b7a")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "#PWR01")
 					(unit 1)
@@ -2846,7 +2846,7 @@
 			(uuid "54b96de9-8809-4008-b25f-ca3d1dfb1e50")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "R14")
 					(unit 1)
@@ -2924,7 +2924,7 @@
 			(uuid "b8bc1701-a0d4-4579-8756-7a1e1aeae283")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "#PWR08")
 					(unit 1)
@@ -3005,7 +3005,7 @@
 			(uuid "253ab738-0d9b-4a6b-b19f-bb849fa7f99d")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "R12")
 					(unit 1)
@@ -3085,7 +3085,7 @@
 			(uuid "f32598ca-b078-4d83-b3de-152a16eb6cf3")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "J1")
 					(unit 1)
@@ -3201,7 +3201,7 @@
 			(uuid "869cef7a-cc9c-41f0-bf34-f3fd8cf334a5")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "BT1")
 					(unit 1)
@@ -3279,7 +3279,7 @@
 			(uuid "f66f599b-4d09-4b95-8016-799e23d07fc4")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "#PWR07")
 					(unit 1)
@@ -3357,7 +3357,7 @@
 			(uuid "a6293479-11e6-47ff-b8a2-a05e023fbf0b")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "#PWR09")
 					(unit 1)
@@ -3438,7 +3438,7 @@
 			(uuid "3ac5ae2f-7776-4db7-9291-328db19c6b57")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(reference "D10")
 					(unit 1)
@@ -3512,7 +3512,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "3")
 				)
@@ -3559,7 +3559,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "9")
 				)
@@ -3633,7 +3633,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "4")
 				)
@@ -3710,7 +3710,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "5")
 				)
@@ -3823,7 +3823,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "6")
 				)
@@ -3858,7 +3858,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "untitled.kicad_sch"
+		(property "Sheetfile" "bat_charger.kicad_sch"
 			(at 82.55 102.2354 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3909,7 +3909,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "2")
 				)
@@ -3956,7 +3956,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "8")
 				)
@@ -4017,7 +4017,7 @@
 			)
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e"
 					(page "7")
 				)

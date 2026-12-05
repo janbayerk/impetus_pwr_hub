@@ -531,7 +531,7 @@
     ]
   },
   "meta": {
-    "filename": "IMPETUS_Board.kicad_pro",
+    "filename": "impetus-pwr-hub-v2.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -737,8 +737,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "IMPETUS_Board.kicad_sch",
-        "name": "IMPETUS_Board",
+        "filename": "impetus-pwr-hub-v2.kicad_sch",
+        "name": "impetus-pwr-hub-v2",
         "uuid": "fba840f3-104b-487e-8170-c93f3e7fdc0e"
       }
     ],
@@ -748,7 +748,7 @@
   "sheets": [
     [
       "fba840f3-104b-487e-8170-c93f3e7fdc0e",
-      "IMPETUS_Board"
+      "impetus-pwr-hub-v2"
     ],
     [
       "94d893e1-bfcb-49e0-adba-95c77add5abc",

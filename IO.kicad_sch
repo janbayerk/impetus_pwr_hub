@@ -2559,7 +2559,7 @@
 			(uuid "f2366724-0f9d-49bd-abdd-df52a63b62d0")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR048")
 					(unit 1)
@@ -2639,7 +2639,7 @@
 			(uuid "05bdbc38-2761-45c8-a503-1335d4b13979")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR054")
 					(unit 1)
@@ -2719,7 +2719,7 @@
 			(uuid "fbb3d421-11d6-4730-868a-48d40a6a81c8")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR060")
 					(unit 1)
@@ -2799,7 +2799,7 @@
 			(uuid "469d14b9-8d9b-4b6d-8e00-b6330133309f")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR057")
 					(unit 1)
@@ -2879,7 +2879,7 @@
 			(uuid "5d28eecf-afc8-498a-8e52-21bf4bc7aab6")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR051")
 					(unit 1)
@@ -2959,7 +2959,7 @@
 			(uuid "dfb886d7-3799-4895-8962-5fe43fc9ff86")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR052")
 					(unit 1)
@@ -3039,7 +3039,7 @@
 			(uuid "60422c18-74a6-4b14-a4df-038665b5c5dc")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR050")
 					(unit 1)
@@ -3119,7 +3119,7 @@
 			(uuid "df705530-1307-4391-99f0-2c1311efdd87")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR045")
 					(unit 1)
@@ -3199,7 +3199,7 @@
 			(uuid "178e0281-e8fa-482b-bcfd-b173aaee3541")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR046")
 					(unit 1)
@@ -3279,7 +3279,7 @@
 			(uuid "eab2d0d6-f148-4ce7-8c8f-94760ed503f8")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR058")
 					(unit 1)
@@ -3359,7 +3359,7 @@
 			(uuid "d9cbddae-d69f-4ca6-bf67-8612d50951b2")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "D6")
 					(unit 1)
@@ -3439,7 +3439,7 @@
 			(uuid "fea7dea2-80e8-49dd-b9e0-2cc166a7e7b9")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR049")
 					(unit 1)
@@ -3519,7 +3519,7 @@
 			(uuid "04e0a28d-ae94-47e0-b720-30a479a95af2")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR053")
 					(unit 1)
@@ -3598,7 +3598,7 @@
 			(uuid "5f371132-478d-4661-85c5-48984fe77847")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR044")
 					(unit 1)
@@ -3678,7 +3678,7 @@
 			(uuid "f88e77ee-a665-4286-b1c5-4ac085978dfc")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR056")
 					(unit 1)
@@ -3872,7 +3872,7 @@
 			(uuid "5cbed215-8803-4b62-971c-2c73349689f7")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "J2")
 					(unit 1)
@@ -4066,7 +4066,7 @@
 			(uuid "a6ffcfd9-ce1f-4610-837b-38c080ec2628")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "J3")
 					(unit 1)
@@ -4144,7 +4144,7 @@
 			(uuid "51702232-60d5-4368-a78a-b93a8d421cf3")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR043")
 					(unit 1)
@@ -4224,7 +4224,7 @@
 			(uuid "e758bc3a-b2f0-4749-bae5-804391ffbeb7")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR059")
 					(unit 1)
@@ -4303,7 +4303,7 @@
 			(uuid "61f1919a-7c8e-47a9-bf2d-b89b8bd6eba5")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR055")
 					(unit 1)
@@ -4383,7 +4383,7 @@
 			(uuid "aa083493-de68-4548-9130-31d90a40aef4")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/aea48d15-cc6c-4003-ae6a-bc06f0ff6be6"
 					(reference "#PWR047")
 					(unit 1)

@@ -12,3 +12,9 @@ _autosave-*
 _restore_backup_*/
 *.lck
 *.bkp
+*.lck
+*.bak
+*-backups/
+fp-info-cache
+_autosave-*
+.DS_Store

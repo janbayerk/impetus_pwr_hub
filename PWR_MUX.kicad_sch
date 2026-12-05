@@ -2318,7 +2318,7 @@
 			(uuid "a78b66ea-1fa5-4f62-a0ba-1e42cf74e92f")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R29")
 					(unit 1)
@@ -2399,7 +2399,7 @@
 			(uuid "9a27e423-7e30-4d6a-b417-12408af4a78c")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R31")
 					(unit 1)
@@ -2478,7 +2478,7 @@
 			(uuid "994d7f43-9f91-43f0-be8e-69723e13822e")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "#PWR064")
 					(unit 1)
@@ -2557,7 +2557,7 @@
 			(uuid "6ab68248-3d34-4442-a7c7-f82da399234c")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "#PWR035")
 					(unit 1)
@@ -2636,7 +2636,7 @@
 			(uuid "562b5547-e25a-4f28-baf1-e5c37d5e2204")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "#PWR042")
 					(unit 1)
@@ -2724,7 +2724,7 @@
 			(uuid "76473a9d-cffb-46c5-afb8-38bc0f45d6d9")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "Q5")
 					(unit 1)
@@ -2806,7 +2806,7 @@
 			(uuid "e10cad63-6eb7-44a1-abba-3ae08071a62e")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "C29")
 					(unit 1)
@@ -2887,7 +2887,7 @@
 			(uuid "6e5d1a82-e9c0-46a2-a0bb-afadd228ffb0")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R32")
 					(unit 1)
@@ -2966,7 +2966,7 @@
 			(uuid "3a6f9d98-54c8-4248-85d1-7385f2502b62")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "C36")
 					(unit 1)
@@ -3045,7 +3045,7 @@
 			(uuid "b94b88ea-fc44-4d31-9477-176d063870be")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R37")
 					(unit 1)
@@ -3127,7 +3127,7 @@
 			(uuid "3cb0eb9f-854d-41a3-bdac-9780dd23f9e0")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "C41")
 					(unit 1)
@@ -3283,7 +3283,7 @@
 			(uuid "6067eed3-cbda-4349-ac3a-9e7dc4efb326")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "U2")
 					(unit 1)
@@ -3362,7 +3362,7 @@
 			(uuid "9b5e4203-9bb8-4a10-ad1b-7d80ff7f6a9f")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "#PWR032")
 					(unit 1)
@@ -3443,7 +3443,7 @@
 			(uuid "15845c37-d007-4ffc-9460-92693a3e73bb")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R49")
 					(unit 1)
@@ -3524,7 +3524,7 @@
 			(uuid "6a46d0b3-9b70-4b0f-bc22-45af64f780da")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R36")
 					(unit 1)
@@ -3605,7 +3605,7 @@
 			(uuid "9260ac20-bdaf-4376-bb99-291749b1d29e")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R35")
 					(unit 1)
@@ -3684,7 +3684,7 @@
 			(uuid "d0be82b4-1bb2-45ed-8667-bd6c042b8621")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "#PWR036")
 					(unit 1)
@@ -3763,7 +3763,7 @@
 			(uuid "6ae90378-20c7-4d66-8c56-93e0e65fee51")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "#PWR033")
 					(unit 1)
@@ -3844,7 +3844,7 @@
 			(uuid "862a0011-c078-4030-9046-b07d425dab07")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R30")
 					(unit 1)
@@ -3926,7 +3926,7 @@
 			(uuid "b0815f15-1950-4ff6-ac44-580344d83cfc")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "C47")
 					(unit 1)
@@ -4007,7 +4007,7 @@
 			(uuid "ddf518df-6213-4098-9e8d-8ed5747e8f38")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R50")
 					(unit 1)
@@ -4087,7 +4087,7 @@
 			(uuid "eec1b552-c63f-4cdc-8aed-d4aa643be4e6")
 		)
 		(instances
-			(project "IMPETUS_Board"
+			(project "impetus-pwr-hub-v2"
 				(path "/fba840f3-104b-487e-8170-c93f3e7fdc0e/4f66a1d4-e0dc-4078-a72d-9064b8cfd47a"
 					(reference "R51")
 					(unit 1)
